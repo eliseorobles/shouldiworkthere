@@ -57,10 +57,10 @@
   },
   {
     "name": "zod",
-    "version": "4.6.5",
+    "version": "4.6.6",
     "license": "MIT",
     "files": [
-      "licenses/zod-4.6.5-LICENSE.txt"
+      "licenses/zod-4.6.6-LICENSE.txt"
     ]
   }
 ]
