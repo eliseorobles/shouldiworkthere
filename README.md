@@ -318,3 +318,7 @@ Security issues have a [private reporting channel](SECURITY.md).
 only its text files for `/api/source`; adding local documents does not automatically publish them.
 CI checks the manifest, runtime notices, tests, and secrets. Release procedures are in
 [`docs/open-source-release.md`](docs/open-source-release.md).
+
+---
+
+Built by [Eliseo Robles](https://eliseorobles.com), CTO of [NurivaTech](https://nurivatech.ai). More open-source projects at [eliseorobles.github.io](https://eliseorobles.github.io).
