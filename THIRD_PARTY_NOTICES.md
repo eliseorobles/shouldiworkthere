@@ -28,6 +28,11 @@ from the locked dependencies, not vendored into this repository. Their upstream 
 to apply. Hosted providers and model access have separate terms; this repository does not distribute
 Jev model weights or grant a provider subscription.
 
+## Documentation checks
+
+[PackReady 0.4.0](https://pypi.org/project/packready/0.4.0/) (MIT) runs only
+as a development tool. Its code is not bundled with the application.
+
 ## Keeping notices current
 
 `node tools/licenses.mjs --write` collects license and notice texts for installed runtime dependencies,

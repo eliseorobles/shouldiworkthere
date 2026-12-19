@@ -50,6 +50,20 @@ The contribution/browser harnesses use synthetic data and local cryptographic ke
 Hosted model evaluation (`npm run eval`) is an explicit, potentially billable
 maintainer task, not a pull-request requirement.
 
+### Check documentation links
+
+In a clean checkout with a Python 3.12 virtual environment active, run:
+
+```sh
+python -m pip install --only-binary=:all: --no-deps --require-hashes -r .github/requirements-docs.txt
+packready check-links .
+```
+
+The scan checks local Markdown paths and images without contacting linked sites.
+For `guide.md#start` it checks the file only. Heading names and page-only
+fragments are outside the check. CI uses a fresh checkout so untracked files
+cannot satisfy missing links.
+
 ## Propose and submit changes
 
 - Open an issue for substantial architecture, protocol, moderation, or dependency changes before implementing them.
